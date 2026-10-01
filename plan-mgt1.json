@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "pdf\\Management 1st Paper.pdf",
+    "page_count": 328,
+    "sha256": "ab6b5885b8ed15aaf3dafa938e883417aa61fae1b0578d49fd18d85e611b99dd"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "mgt1",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9969,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 327,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "contents",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 23,
+      "headings": 0,
+      "headers": 175,
+      "contents": 14
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-mgt1-ch01-2026",
+      "title": "ব্যবসােয়র েমৗিলক ধারণা",
+      "start_index": 8,
+      "end_index": 42,
+      "start_printed": 9,
+      "end_printed": 42,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-mgt1-ch02-2026",
+      "title": "ব্যবসায় পিরেবশ",
+      "start_index": 42,
+      "end_index": 66,
+      "start_printed": 43,
+      "end_printed": 66,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-mgt1-ch03-2026",
+      "title": "একমািলকানা ব্যবসায়",
+      "start_index": 66,
+      "end_index": 87,
+      "start_printed": 67,
+      "end_printed": 87,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-mgt1-ch04-2026",
+      "title": "অংশীদাির ব্যবসায়",
+      "start_index": 87,
+      "end_index": 113,
+      "start_printed": 88,
+      "end_printed": 113,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-mgt1-ch05-2026",
+      "title": "েযৗথ মূলধনী ব্যবসায়",
+      "start_index": 113,
+      "end_index": 146,
+      "start_printed": 114,
+      "end_printed": 146,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-mgt1-ch06-2026",
+      "title": "সমবায় সিমিত",
+      "start_index": 146,
+      "end_index": 170,
+      "start_printed": 147,
+      "end_printed": 170,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-mgt1-ch07-2026",
+      "title": "রাģņয় ব্যবসায়",
+      "start_index": 170,
+      "end_index": 192,
+      "start_printed": 171,
+      "end_printed": 192,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-mgt1-ch08-2026",
+      "title": "ব্যবসােয়র আইনগত িদক",
+      "start_index": 192,
+      "end_index": 215,
+      "start_printed": 193,
+      "end_printed": 215,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-mgt1-ch09-2026",
+      "title": "ব্যবসােয় সহায়ক েসবা",
+      "start_index": 215,
+      "end_index": 237,
+      "start_printed": 216,
+      "end_printed": 237,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-mgt1-ch10-2026",
+      "title": "ব্যবসায় উেদ্যাগ",
+      "start_index": 237,
+      "end_index": 256,
+      "start_printed": 238,
+      "end_printed": 256,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-mgt1-ch11-2026",
+      "title": "ব্যবসােয় তথ্য ও েযাগােযাগ óযুিক্তর ব্যবহার",
+      "start_index": 256,
+      "end_index": 277,
+      "start_printed": 257,
+      "end_printed": 277,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-mgt1-ch12-2026",
+      "title": "ব্যবসায় ৈনিতকতা ও সামািজক দায়বদ্ধতা",
+      "start_index": 277,
+      "end_index": 303,
+      "start_printed": 278,
+      "end_printed": 303,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 13,
+      "name": "hsc-mgt1-ch13-2026",
+      "title": "এইচএসিস ২০২৬ েবাডৰ্ óেশ্নর সমাধান",
+      "start_index": 303,
+      "end_index": 313,
+      "start_printed": 304,
+      "end_printed": 313,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 14,
+      "name": "hsc-mgt1-ch14-2026",
+      "title": "পূণৰ্া মেডল েটস্ট",
+      "start_index": 313,
+      "end_index": 328,
+      "start_printed": 314,
+      "end_printed": 328,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    }
+  ],
+  "warnings": []
+}

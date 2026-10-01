@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "pdf\\Management 2nd Paper.pdf",
+    "page_count": 320,
+    "sha256": "21408fe56dafcd2995b8e19342d52af21b9416502c424ff4fe2e9da1215a0766"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "mgt2",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9968,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 319,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "contents",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 47,
+      "headings": 0,
+      "headers": 226,
+      "contents": 12
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-mgt2-ch01-2026",
+      "title": "ব্যবস্থাপনার ধারণা",
+      "start_index": 8,
+      "end_index": 38,
+      "start_printed": 9,
+      "end_printed": 38,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-mgt2-ch02-2026",
+      "title": "ব্যবস্থাপনা নীিত",
+      "start_index": 38,
+      "end_index": 67,
+      "start_printed": 39,
+      "end_printed": 67,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-mgt2-ch03-2026",
+      "title": "পিরকল্পনা óণয়ন ও িসদ্ধান্ত হণ",
+      "start_index": 67,
+      "end_index": 95,
+      "start_printed": 68,
+      "end_printed": 95,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-mgt2-ch04-2026",
+      "title": "সংগňঠতকরণ",
+      "start_index": 95,
+      "end_index": 130,
+      "start_printed": 96,
+      "end_printed": 130,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-mgt2-ch05-2026",
+      "title": "কমীৰ্সংস্থান",
+      "start_index": 130,
+      "end_index": 161,
+      "start_printed": 131,
+      "end_printed": 161,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-mgt2-ch06-2026",
+      "title": "েনতৃÈ",
+      "start_index": 161,
+      "end_index": 191,
+      "start_printed": 162,
+      "end_printed": 191,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-mgt2-ch07-2026",
+      "title": "েóষণা",
+      "start_index": 191,
+      "end_index": 219,
+      "start_printed": 192,
+      "end_printed": 219,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-mgt2-ch08-2026",
+      "title": "েযাগােযাগ",
+      "start_index": 219,
+      "end_index": 246,
+      "start_printed": 220,
+      "end_printed": 246,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-mgt2-ch09-2026",
+      "title": "সমêয়সাধন",
+      "start_index": 246,
+      "end_index": 266,
+      "start_printed": 247,
+      "end_printed": 266,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-mgt2-ch10-2026",
+      "title": "িনয়åণ",
+      "start_index": 266,
+      "end_index": 295,
+      "start_printed": 267,
+      "end_printed": 295,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-mgt2-ch11-2026",
+      "title": "এইচএসিস ২০২৬ েবাডৰ্ óেশ্নর সমাধান",
+      "start_index": 295,
+      "end_index": 307,
+      "start_printed": 296,
+      "end_printed": 307,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-mgt2-ch12-2026",
+      "title": "পূণৰ্া মেডল েটস্ট",
+      "start_index": 307,
+      "end_index": 320,
+      "start_printed": 308,
+      "end_printed": 320,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    }
+  ],
+  "warnings": []
+}
