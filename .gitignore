@@ -43,6 +43,7 @@ Thumbs.db
 # Project-specific: source books and generated output
 # (copyrighted textbook PDFs and their sliced chapters should never be committed)
 pdf/
+books/
 output/
 
 # Runtime artifacts

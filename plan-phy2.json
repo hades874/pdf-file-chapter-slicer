@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "books\\Physics 2nd Paper.pdf",
+    "page_count": 920,
+    "sha256": "06924994e84ecd6275965951517f96ce407903b7df6a11ee055e810d2701ac39"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "phy2",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9967,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 919,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "breadcrumb",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 14,
+      "headings": 4,
+      "headers": 734,
+      "contents": 13
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-phy2-ch01-2026",
+      "title": "তাপগতততিদ্যা",
+      "start_index": 8,
+      "end_index": 100,
+      "start_printed": 9,
+      "end_printed": 100,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-phy2-ch02-2026",
+      "title": "বির তবিৎ",
+      "start_index": 100,
+      "end_index": 204,
+      "start_printed": 101,
+      "end_printed": 204,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-phy2-ch03-2026",
+      "title": "চল তড়িৎ",
+      "start_index": 204,
+      "end_index": 321,
+      "start_printed": 205,
+      "end_printed": 321,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-phy2-ch04-2026",
+      "title": "তবিৎ প্রিাহের চ ৌম্বক বিয়া ও ুম্বকত্ব",
+      "start_index": 321,
+      "end_index": 395,
+      "start_printed": 322,
+      "end_printed": 395,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-phy2-ch05-2026",
+      "title": "তাবিতচুম্বকীয় আবিশ ও পবিিতথী প্রিাহ",
+      "start_index": 395,
+      "end_index": 462,
+      "start_printed": 396,
+      "end_printed": 462,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-phy2-ch06-2026",
+      "title": "জ্যাবিবতক আল াকবিজ্ঞান",
+      "start_index": 462,
+      "end_index": 529,
+      "start_printed": 463,
+      "end_printed": 529,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-phy2-ch07-2026",
+      "title": "ভ ৌত আল াকবিজ্ঞান",
+      "start_index": 529,
+      "end_index": 594,
+      "start_printed": 530,
+      "end_printed": 594,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-phy2-ch08-2026",
+      "title": "আধ্ুবনক পদার্থবিজ্ঞাননর সূচনা",
+      "start_index": 594,
+      "end_index": 683,
+      "start_printed": 595,
+      "end_printed": 683,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-phy2-ch09-2026",
+      "title": "পরমাণুর মডেল ও বনউবিয়ার পদার্থবিজ্ঞান",
+      "start_index": 683,
+      "end_index": 762,
+      "start_printed": 684,
+      "end_printed": 762,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-phy2-ch10-2026",
+      "title": "সেবিকন্ডাক্টর ও ইলেক্ট্রবনক্স",
+      "start_index": 762,
+      "end_index": 861,
+      "start_printed": 763,
+      "end_printed": 861,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-phy2-ch11-2026",
+      "title": "জ াবিবিথজ্ঞান",
+      "start_index": 861,
+      "end_index": 901,
+      "start_printed": 862,
+      "end_printed": 901,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-phy2-ch12-2026",
+      "title": "এইচএসদ্বস ২০২৬ ব োর্ড প্রশ্ন সমোধোন",
+      "start_index": 901,
+      "end_index": 908,
+      "start_printed": 902,
+      "end_printed": 908,
+      "source": "breadcrumb+contents",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 13,
+      "name": "hsc-phy2-ch13-2026",
+      "title": "মডেল টেস্ট",
+      "start_index": 908,
+      "end_index": 920,
+      "start_printed": 909,
+      "end_printed": 920,
+      "source": "breadcrumb+contents",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    }
+  ],
+  "warnings": [
+    "chapter numbers were not a clean 1..N run; renumbered sequentially"
+  ]
+}

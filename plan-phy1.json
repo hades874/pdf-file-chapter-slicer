@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "books\\Physics 1st Paper.pdf",
+    "page_count": 824,
+    "sha256": "6d9a431171f40c72c24c9d298ee675d2355537270c1d7d6a1049ad7fee3af65a"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "phy1",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9976,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 823,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "breadcrumb",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 13,
+      "headings": 4,
+      "headers": 711,
+      "contents": 12
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-phy1-ch01-2026",
+      "title": "ভ ৌতজগৎ ও পবিমাপ",
+      "start_index": 8,
+      "end_index": 62,
+      "start_printed": 9,
+      "end_printed": 62,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-phy1-ch02-2026",
+      "title": "ভেক্টর",
+      "start_index": 62,
+      "end_index": 163,
+      "start_printed": 63,
+      "end_printed": 163,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-phy1-ch03-2026",
+      "title": "গবিবিদযা",
+      "start_index": 163,
+      "end_index": 250,
+      "start_printed": 164,
+      "end_printed": 250,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-phy1-ch04-2026",
+      "title": "বনউটনীয় িলবিদযা",
+      "start_index": 250,
+      "end_index": 353,
+      "start_printed": 251,
+      "end_printed": 353,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-phy1-ch05-2026",
+      "title": "কাজ, শবি ও ক্ষমতা",
+      "start_index": 353,
+      "end_index": 421,
+      "start_printed": 354,
+      "end_printed": 421,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-phy1-ch06-2026",
+      "title": "মহাকর্থ ও অবিকর্থ",
+      "start_index": 421,
+      "end_index": 484,
+      "start_printed": 422,
+      "end_printed": 484,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-phy1-ch07-2026",
+      "title": "পদার্র্থর গাঠবনক ধ্র্থ",
+      "start_index": 484,
+      "end_index": 540,
+      "start_printed": 485,
+      "end_printed": 540,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-phy1-ch08-2026",
+      "title": "পর্যাবৃত্ত গতি",
+      "start_index": 540,
+      "end_index": 638,
+      "start_printed": 541,
+      "end_printed": 638,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-phy1-ch09-2026",
+      "title": "তরঙ্গ",
+      "start_index": 638,
+      "end_index": 722,
+      "start_printed": 639,
+      "end_printed": 722,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-phy1-ch10-2026",
+      "title": "আদর্শ গ্যাস ও গ্যাসসর গ্তিিত্ত্ব",
+      "start_index": 722,
+      "end_index": 808,
+      "start_printed": 723,
+      "end_printed": 808,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-phy1-ch11-2026",
+      "title": "এইচএসসস ২০২৬ শ্নবার্ষ প্রন সমাযাি",
+      "start_index": 808,
+      "end_index": 814,
+      "start_printed": 809,
+      "end_printed": 814,
+      "source": "breadcrumb+contents",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-phy1-ch12-2026",
+      "title": "মডেল টেস্ট",
+      "start_index": 814,
+      "end_index": 824,
+      "start_printed": 815,
+      "end_printed": 824,
+      "source": "breadcrumb+contents",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    }
+  ],
+  "warnings": [
+    "chapter numbers were not a clean 1..N run; renumbered sequentially"
+  ]
+}

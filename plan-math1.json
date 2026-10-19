@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "books\\Higher Math 1st Paper.pdf",
+    "page_count": 948,
+    "sha256": "791c10f1aa033ba7cc62e1d7eb6b462edf67f67acab5f814a573af5fa86d1900"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "math1",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9989,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 947,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "contents",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 194,
+      "headings": 4,
+      "headers": 629,
+      "contents": 12
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-math1-ch01-2026",
+      "title": "ম্যাŅµক্স ও িনণৰ্ায়ক",
+      "start_index": 8,
+      "end_index": 93,
+      "start_printed": 9,
+      "end_printed": 93,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-math1-ch02-2026",
+      "title": "েভক্টর",
+      "start_index": 93,
+      "end_index": 156,
+      "start_printed": 94,
+      "end_printed": 156,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-math1-ch03-2026",
+      "title": "সরল েরখা",
+      "start_index": 156,
+      "end_index": 288,
+      "start_printed": 157,
+      "end_printed": 288,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-math1-ch04-2026",
+      "title": "বৃত্ত",
+      "start_index": 288,
+      "end_index": 382,
+      "start_printed": 289,
+      "end_printed": 382,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-math1-ch05-2026",
+      "title": "িবন্যাস ও সমােবশ",
+      "start_index": 382,
+      "end_index": 434,
+      "start_printed": 383,
+      "end_printed": 434,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-math1-ch06-2026",
+      "title": "িËেকাণিমিতক অনুপাত",
+      "start_index": 434,
+      "end_index": 503,
+      "start_printed": 435,
+      "end_printed": 503,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-math1-ch07-2026",
+      "title": "সংযুক্ত েকােণর িËেকাণিমিতক অনুপাত",
+      "start_index": 503,
+      "end_index": 617,
+      "start_printed": 504,
+      "end_printed": 617,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-math1-ch08-2026",
+      "title": "ফাংশন ও ফাংশেনর েলখিচË",
+      "start_index": 617,
+      "end_index": 673,
+      "start_printed": 618,
+      "end_printed": 673,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-math1-ch09-2026",
+      "title": "অন্তরীকরণ",
+      "start_index": 673,
+      "end_index": 799,
+      "start_printed": 674,
+      "end_printed": 799,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-math1-ch10-2026",
+      "title": "েযাগজীকরণ",
+      "start_index": 799,
+      "end_index": 926,
+      "start_printed": 800,
+      "end_printed": 926,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-math1-ch11-2026",
+      "title": "এইচএসিস ২০২৬ েবাডৰ্ óেশ্নর সমাধান",
+      "start_index": 926,
+      "end_index": 938,
+      "start_printed": 927,
+      "end_printed": 938,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-math1-ch12-2026",
+      "title": "পূণৰ্া মেডল েটস্ট",
+      "start_index": 938,
+      "end_index": 948,
+      "start_printed": 939,
+      "end_printed": 948,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    }
+  ],
+  "warnings": []
+}

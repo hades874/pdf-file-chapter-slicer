@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "books\\Higher Math 2nd Paper.pdf",
+    "page_count": 688,
+    "sha256": "e8d75f2029dc5d5e7182d854827a47f5e606f0b565a02d8f23f8e41a35944b08"
+  },
+  "book": {
+    "grade": "hsc",
+    "subject": "math2",
+    "year": 2026
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 0.9985,
+    "segments": [
+      {
+        "from_index": 8,
+        "to_index": 687,
+        "offset": 0
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "contents",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 63,
+      "headings": 6,
+      "headers": 482,
+      "contents": 12
+    },
+    "contents_page_index": 7
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 8
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "hsc-math2-ch01-2026",
+      "title": "বাস্তব সংখ্যা ও অসমতা",
+      "start_index": 8,
+      "end_index": 59,
+      "start_printed": 9,
+      "end_printed": 59,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 2,
+      "name": "hsc-math2-ch02-2026",
+      "title": "েযাগাĞয়ী েóাাম",
+      "start_index": 59,
+      "end_index": 118,
+      "start_printed": 60,
+      "end_printed": 118,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 3,
+      "name": "hsc-math2-ch03-2026",
+      "title": "জŅটল সংখ্যা",
+      "start_index": 118,
+      "end_index": 192,
+      "start_printed": 119,
+      "end_printed": 192,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 4,
+      "name": "hsc-math2-ch04-2026",
+      "title": "বহুপদী ও বহুপদী সমীকরণ",
+      "start_index": 192,
+      "end_index": 243,
+      "start_printed": 193,
+      "end_printed": 243,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 5,
+      "name": "hsc-math2-ch05-2026",
+      "title": "িÔপদী িবস্তৃিত",
+      "start_index": 243,
+      "end_index": 285,
+      "start_printed": 244,
+      "end_printed": 285,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 6,
+      "name": "hsc-math2-ch06-2026",
+      "title": "কিনক",
+      "start_index": 285,
+      "end_index": 404,
+      "start_printed": 286,
+      "end_printed": 404,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 7,
+      "name": "hsc-math2-ch07-2026",
+      "title": "িËেকাণিমিতক সমীকরণ",
+      "start_index": 404,
+      "end_index": 468,
+      "start_printed": 405,
+      "end_printed": 468,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 8,
+      "name": "hsc-math2-ch08-2026",
+      "title": "িস্থিতিবদ্যা",
+      "start_index": 468,
+      "end_index": 540,
+      "start_printed": 469,
+      "end_printed": 540,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 9,
+      "name": "hsc-math2-ch09-2026",
+      "title": "সমতেল বস্তুকণার গিত",
+      "start_index": 540,
+      "end_index": 620,
+      "start_printed": 541,
+      "end_printed": 620,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 10,
+      "name": "hsc-math2-ch10-2026",
+      "title": "িবস্তার পিরমাপ ও সম্ভাবনা",
+      "start_index": 620,
+      "end_index": 669,
+      "start_printed": 621,
+      "end_printed": 669,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 11,
+      "name": "hsc-math2-ch11-2026",
+      "title": "এইচএসিস ২০২৬ েবাডৰ্ óেশ্নর সমাধান",
+      "start_index": 669,
+      "end_index": 678,
+      "start_printed": 670,
+      "end_printed": 678,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    },
+    {
+      "chapter_no": 12,
+      "name": "hsc-math2-ch12-2026",
+      "title": "পূণৰ্া মেডল েটস্ট",
+      "start_index": 678,
+      "end_index": 688,
+      "start_printed": 679,
+      "end_printed": 688,
+      "source": "contents",
+      "confidence": 0.88,
+      "flags": []
+    }
+  ],
+  "warnings": [
+    "headings sees a chapter starting on page 342 that the chosen source missed"
+  ]
+}
