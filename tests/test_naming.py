@@ -46,3 +46,16 @@ def test_rejects_a_grade_with_unsafe_characters():
 def test_rejects_a_non_positive_chapter_number():
     with pytest.raises(ValueError):
         naming.build_name("hsc", "mkt1", 0, 2026)
+
+
+def test_edition_follows_the_subject():
+    assert naming.build_name("ssc", "phy", 1, 2027, edition="mb") == "ssc-phy-mb-ch01-2027"
+
+
+def test_no_edition_leaves_the_name_unchanged():
+    assert naming.build_name("ssc", "phy", 1, 2027, edition=None) == "ssc-phy-ch01-2027"
+
+
+def test_edition_must_be_filename_safe():
+    with pytest.raises(ValueError):
+        naming.validate_edition("m b/")

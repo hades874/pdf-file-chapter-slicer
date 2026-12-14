@@ -28,7 +28,7 @@ def file_hash(path):
 
 
 def build(pdf_path, doc, detection, page_map, grade, subject, year,
-          template=naming.DEFAULT_TEMPLATE):
+          template=naming.DEFAULT_TEMPLATE, edition=None):
     """Turn a DetectionResult into the plan dictionary."""
     pdf_path = Path(pdf_path)
     chapters = []
@@ -36,7 +36,7 @@ def build(pdf_path, doc, detection, page_map, grade, subject, year,
         chapters.append({
             "chapter_no": chapter.chapter_no,
             "name": naming.build_name(grade, subject, chapter.chapter_no, year,
-                                      template=template),
+                                      template=template, edition=edition),
             "title": chapter.title,
             "start_index": chapter.start_index,
             "end_index": chapter.end_index,
@@ -59,7 +59,8 @@ def build(pdf_path, doc, detection, page_map, grade, subject, year,
             "page_count": doc.page_count,
             "sha256": file_hash(pdf_path),
         },
-        "book": {"grade": grade, "subject": subject, "year": int(year)},
+        "book": {"grade": grade, "subject": subject, "year": int(year),
+                 "edition": naming.validate_edition(edition)},
         "naming": {"template": template},
         "page_map": page_map.to_dict(),
         "detection": {

@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "path": "OB27_MasterBook/books/OB27_MB_Class 9-10_Physics.pdf",
+    "page_count": 668,
+    "sha256": "f73995196ded8ed63885244600cf9ae24dd21151cdf06c2c33682c97d0ca2d1a"
+  },
+  "book": {
+    "grade": "ssc",
+    "subject": "phy",
+    "year": 2027,
+    "edition": "mb"
+  },
+  "naming": {
+    "template": "{grade}-{subject}-ch{chapter:02d}-{year}"
+  },
+  "page_map": {
+    "source": "detected-footer",
+    "confidence": 1.0,
+    "segments": [
+      {
+        "from_index": 2,
+        "to_index": 667,
+        "offset": -4
+      }
+    ],
+    "labels": []
+  },
+  "detection": {
+    "primary": "breadcrumb",
+    "sources": {
+      "outline": 0,
+      "breadcrumb": 15,
+      "headings": 2,
+      "headers": 590,
+      "contents": 0
+    },
+    "contents_page_index": null
+  },
+  "front_matter": {
+    "start_index": 0,
+    "end_index": 2
+  },
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "name": "ssc-phy-mb-ch01-2027",
+      "title": "ভ ৌত রাশি এবং তাদের পরিমাপ",
+      "start_index": 2,
+      "end_index": 49,
+      "start_printed": 7,
+      "end_printed": 53,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 2,
+      "name": "ssc-phy-mb-ch02-2027",
+      "title": "গতি",
+      "start_index": 49,
+      "end_index": 95,
+      "start_printed": 54,
+      "end_printed": 99,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 3,
+      "name": "ssc-phy-mb-ch03-2027",
+      "title": "বল",
+      "start_index": 95,
+      "end_index": 150,
+      "start_printed": 100,
+      "end_printed": 154,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 4,
+      "name": "ssc-phy-mb-ch04-2027",
+      "title": "কাজ, ক্ষমতা ও শক্তি",
+      "start_index": 150,
+      "end_index": 209,
+      "start_printed": 155,
+      "end_printed": 213,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 5,
+      "name": "ssc-phy-mb-ch05-2027",
+      "title": "পদার্থের অবস্থা ও চাপ",
+      "start_index": 209,
+      "end_index": 269,
+      "start_printed": 214,
+      "end_printed": 273,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 6,
+      "name": "ssc-phy-mb-ch06-2027",
+      "title": "বস্তুর ওপর তাপের প্রভাব",
+      "start_index": 269,
+      "end_index": 322,
+      "start_printed": 274,
+      "end_printed": 326,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 7,
+      "name": "ssc-phy-mb-ch07-2027",
+      "title": "তরঙ্গ ও শব্দ",
+      "start_index": 322,
+      "end_index": 376,
+      "start_printed": 327,
+      "end_printed": 380,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 8,
+      "name": "ssc-phy-mb-ch08-2027",
+      "title": "আল োর প্রতিফলন",
+      "start_index": 376,
+      "end_index": 431,
+      "start_printed": 381,
+      "end_printed": 435,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 9,
+      "name": "ssc-phy-mb-ch09-2027",
+      "title": "আল োর প্রতিসরণ",
+      "start_index": 431,
+      "end_index": 479,
+      "start_printed": 436,
+      "end_printed": 483,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 10,
+      "name": "ssc-phy-mb-ch10-2027",
+      "title": "স্থির বিদ্যুৎ",
+      "start_index": 479,
+      "end_index": 528,
+      "start_printed": 484,
+      "end_printed": 532,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 11,
+      "name": "ssc-phy-mb-ch11-2027",
+      "title": "চল বিদ্যুৎ",
+      "start_index": 528,
+      "end_index": 591,
+      "start_printed": 533,
+      "end_printed": 595,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 12,
+      "name": "ssc-phy-mb-ch12-2027",
+      "title": "বিদ্যুতের চ ৌম্বক ক্রিয়া",
+      "start_index": 591,
+      "end_index": 626,
+      "start_printed": 596,
+      "end_printed": 630,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    },
+    {
+      "chapter_no": 13,
+      "name": "ssc-phy-mb-ch13-2027",
+      "title": "তেজস্ক্রিয়তা ও ইলেকট্রনিকস",
+      "start_index": 626,
+      "end_index": 658,
+      "start_printed": 631,
+      "end_printed": 662,
+      "source": "breadcrumb",
+      "confidence": 0.99,
+      "flags": [
+        "renumbered"
+      ]
+    }
+  ],
+  "warnings": [
+    "chapter numbers were not a clean 1..N run; renumbered sequentially"
+  ]
+}

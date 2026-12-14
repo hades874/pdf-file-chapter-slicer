@@ -15,6 +15,7 @@ DEFAULTS = {
     "top_frac": 0.08,
     "min_pages": 1,
     "page_offset": None,
+    "edition": None,
     "template": naming.DEFAULT_TEMPLATE,
 }
 

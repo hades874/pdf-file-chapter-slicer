@@ -52,6 +52,29 @@ page systems, the detection source and the confidence for every chapter.
 codes are rejected with a suggestion, because a typo would otherwise misname a
 whole book.
 
+## Workspace (OB27_MasterBook)
+
+```
+python -m chapter_slicer init          # creates OB27_MasterBook/{books,plans,output}
+```
+
+```
+OB27_MasterBook/
+  books/    drop each individual book PDF here
+  plans/    hsc-mkt1-2026.json ... one editable plan per book
+  output/   hsc-mkt1-2026/  hsc-mkt1-ch01-2026.pdf ... + manifest CSV
+```
+
+```
+python -m chapter_slicer plan "Marketing 1st Paper.pdf" --grade hsc --subject mkt1 --year 2026
+python -m chapter_slicer slice OB27_MasterBook/plans/hsc-mkt1-2026.json
+```
+
+A bare filename is looked up in `books/`; the plan lands in `plans/`; `slice`
+writes to `output/<grade>-<subject>-<year>/`. `--out`, `--out-dir` and
+`--workspace` override any of this. The `books/` and `output/` folders are
+git-ignored.
+
 ### Options
 
 | Flag | Meaning |

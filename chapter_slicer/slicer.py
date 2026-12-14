@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pymupdf as fitz
 
-from . import plan as plan_module
+from . import naming, plan as plan_module
 
 MANIFEST_COLUMNS = [
     "chapter_no", "file", "title",
@@ -24,14 +24,18 @@ class StalePlan(RuntimeError):
     """Raised when the PDF no longer matches the one the plan was built from."""
 
 
-def default_out_dir(data):
+def _stem(data):
     book = data["book"]
-    return Path("output") / "{}-{}-{}".format(book["grade"], book["subject"], book["year"])
+    return naming.book_stem(book["grade"], book["subject"], book["year"],
+                            book.get("edition"))
+
+
+def default_out_dir(data):
+    return Path("output") / _stem(data)
 
 
 def manifest_name(data):
-    book = data["book"]
-    return "{}-{}-{}-manifest.csv".format(book["grade"], book["subject"], book["year"])
+    return _stem(data) + "-manifest.csv"
 
 
 def _check_source(data, force):
